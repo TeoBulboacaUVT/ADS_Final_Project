@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+
+# Agents Folder
+**/agents/
+
+# Gemini Markdown Files
+**/GEMINI.md
+
+# Python Compiled Files and Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.cache/
